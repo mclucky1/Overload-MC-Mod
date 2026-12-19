@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B  ",
+    "G  ",
+    "B  "
+  ],
+  "key": {
+    "G": {"item": "overload:reality_gem"},
+    "B": {"item": "minecraft:bread"}
+  },
+  "result": {
+    "id": "overload:reality_gem_sandwich",
+    "count": 1
+  }
+}

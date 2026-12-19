@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GIG",
+    "IRI",
+    "GIG"
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "G": {"item": "minecraft:gold_nugget"}
+  },
+  "result": {
+    "id": "overload:player_compass",
+    "count": 1
+  }
+}

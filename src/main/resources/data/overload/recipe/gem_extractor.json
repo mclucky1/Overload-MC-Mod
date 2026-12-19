@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " NN",
+    " IN",
+    "I  "
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "N": {"item": "minecraft:iron_nugget"}
+  },
+  "result": {
+    "id": "overload:gem_extractor",
+    "count": 1
+  }
+}

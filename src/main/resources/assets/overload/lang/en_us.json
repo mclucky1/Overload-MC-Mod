@@ -1,0 +1,12 @@
+{
+  "message.overload.player_compass.bound_player": "Bound %1$s to compass",
+  "message.overload.player_compass.unbound_player": "Cleared compass binding",
+  "message.overload.player_compass.compass_unknown": "Unknown",
+  "tooltip.overload.player_compass.bound_to": "Bound to %1$s",
+  "item.overload.player_compass": "Trackingcompass",
+  "item.overload.reality_gem": "Reality Gem",
+  "item.overload.reality_gem_sandwich": "Reality Gem-Sandwich",
+  "item.overload.gem_extractor": "Gem Extractor",
+  "effect.overload.overloaded": "Overloaded",
+  "creativetab.overload.overload": "Overload"
+}

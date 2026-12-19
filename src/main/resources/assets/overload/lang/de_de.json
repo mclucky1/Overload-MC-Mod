@@ -1,0 +1,12 @@
+{
+  "message.overload.player_compass.bound_player": "%1$s zum Kompass gebunden",
+  "message.overload.player_compass.unbound_player": "Kompass Verbindung aufgehoben",
+  "message.overload.player_compass.compass_unknown": "Unbekannt",
+  "tooltip.overload.player_compass.bound_to": "Gebunden zu %1$s",
+  "item.overload.player_compass": "Kompass Tracker",
+  "item.overload.reality_gem": "Realitätsstein",
+  "item.overload.reality_gem_sandwich": "Realitätsstein-Sandwich",
+  "item.overload.gem_extractor": "Edelstein Extraktor",
+  "effect.overload.overloaded": "Überladen",
+  "creativetab.overload.overload": "Overload"
+}
